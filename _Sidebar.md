@@ -12,3 +12,4 @@ Let's start!
 
 6. Analyses
 
+7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
