@@ -1,15 +1,15 @@
-Contents
+**Contents**
 
-1. Requirement
+**1. Requirement**
 
-2. Download
+**2. Download**
 
-3. Compilation
+**3. Compilation**
 
-4. Rfold model
+**4. Rfold model**
 
-5. ParasoR model
+**5. ParasoR model**
 
-6. Analyses
+**6. Analyses**
 
-7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
+**7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)**
