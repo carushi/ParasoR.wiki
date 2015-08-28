@@ -15,6 +15,8 @@ Let's start using ParasoR on your own PC!
 
 5. Secondary structure prediction
 
-6. 
+6. Directory
+
+
 
 Contact: l {dot} cawaguchi {at} gmail {dot} com
