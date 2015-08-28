@@ -9,8 +9,9 @@ In this mode, ParasoR computes a partition function and features shown below.
 ### 3. [Acc](#head3)
 ### 4. [RNA profile](#head4)
 ### 5. [Centroid structure](#head5)
+### 6. [Sample output](#head6)
 
-### <a href="head1"></a>Bpp
+### <a name="head1"></a>Bpp
 
     ParasoR --pre
     ParasoR --pre --bpp=0.1 # Output only Bpp >= 0.1
@@ -18,14 +19,14 @@ In this mode, ParasoR computes a partition function and features shown below.
     #Format: * {tab} Left position (1-N) {tab} Right position {tab} Bpp
     *       1       5       6.491984539e-08
 
-### <a href="head2"></a>Stem prob
+### <a name="head2"></a>Stem prob
 
     ParasoR --pre --stem
 
     #Format: * {tab} Base (ACGU) {tab} : {tab} Stem prob
     *       A       :       0.002837564766
 
-### <a href="head3"></a>Acc
+### <a name="head3"></a>Acc
 
     ParasoR --pre --acc
     ParasoR --pre --acc -w 20
@@ -33,7 +34,7 @@ In this mode, ParasoR computes a partition function and features shown below.
     #Format: Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
     *       1-11    :       7.115570499
 
-### RNA profile
+### <a name="head4"></a>RNA profile
 
     ParasoR --pre --prof
     
@@ -47,7 +48,7 @@ In this mode, ParasoR computes a partition function and features shown below.
     OSSSSSSSMSSSSHHHHHHHHHHSSSSMMMMMSSISSSBSSSSSISSSHHHHHHHHHSSS....
 
 
-### Centroid structure
+### <a name="head5"></a>Centroid structure
 
     ParasoR --pre --struct 
     ParasoR --pre --struct=0.5 --image # Output images (*.ps file) for global or local centroid structures (γ=0.5)
@@ -56,7 +57,7 @@ In this mode, ParasoR computes a partition function and features shown below.
     #Format: bracket style secondary structure
     #structure .(((((((.((((..........))))........(((.(((((.(((.........))).)))))))).......((((((....))))))....((((...........))))..))))))).(((((....((......((((...(((......)))..))))...))...)))))...............................((((..................))))...........................((((((((.(((((....((......(((((.....)))))......))....))))).)))...)))))..(.....((((((...(................(((.........))).........((.((((..((.................((((((((.(((.....)))...))).))))).........))..)))).))........).))))))...)...(((((((.((((((....)).))))..((......))...(((((((((..........))).))))))...((.(((.(((((....((((((((......(((((((...............))).))))......))))))))...)))))))).))))))))).......(((((((...((((.............((((...))))..............((((((((.(((((..........))))).)))...)))))..(((((((.((.............................))..))))))).........)))).)))))))...............(((((............((.(((.........))).))..........)))))...............................(((......((..((((((.............((((............................................................................)))).............))))))..))........))).................................((((..............................................................................((((((((......))))))))..(((((.(((..(.(((......))).)..))).)))))...................................)))).............(((((.((....................)).))))).............................................................(((((.((((.(((((........(((.....)))...)))))...)))).))))).............................................((....)).........................(((((.((((((((..................((((((((.(((.((((...................(((((..............)))))............................))))))))))).))))..(((........)))...............((........))...))....))))))..)))))....
 
-### Sample output (Bpp)
+### <a name="head6"></a>Sample output (Bpp)
 
     #-Check working directory: /home/carushi/ParasoR
     #-Temperature 37 616.321
