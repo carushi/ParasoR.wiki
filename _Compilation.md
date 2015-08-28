@@ -46,6 +46,7 @@ Then, ParasoR creates test outputs to the doc folder.
 * doc/pre.txt
 
 * * stem probability 
+
 * doc/pre_r.txt
 
 * * stem probability for an anti-sense sequence
