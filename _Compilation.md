@@ -1,4 +1,4 @@
-## Move to Downloaded folder
+## Move to the downloaded folder
 
 Type cd (UNIX or Linux) or dir (Windows) command.
 
@@ -8,7 +8,7 @@ Type cd (UNIX or Linux) or dir (Windows) command.
 
 
 
-## Make an exe file.
+## Make an executable file.
 Type make (and make install) command
 
     make
