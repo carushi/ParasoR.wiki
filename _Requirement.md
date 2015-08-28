@@ -5,7 +5,7 @@
 We already tested ParasoR running with Apple LLVM version 6.0, GCC 4.5.3, and 4.8.1.
 
 ###Visualization
-* Probability : R language 
+* Probability: R language 
 
 * * Tested by R.3.1.1
 
