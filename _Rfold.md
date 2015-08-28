@@ -9,26 +9,27 @@ In this mode, ParasoR computes a partition function and features shown below.
     ParasoR --pre
     ParasoR --pre --bpp=0.1 # Output only Bpp >= 0.1
 
-    * {tab} Left position (1-N) {tab} Right position {tab} Bpp
+    #Format: * {tab} Left position (1-N) {tab} Right position {tab} Bpp
     *       1       5       6.491984539e-08
 
 ### Stem prob
 
     ParasoR --pre --stem
 
-    * {tab} Base (ACGU) {tab} : {tab} Stem prob
+    #Format: * {tab} Base (ACGU) {tab} : {tab} Stem prob
     *       A       :       0.002837564766
 
 ### Acc
 
     ParasoR --pre --acc
+    ParasoR --pre --acc --window 20
 
-    Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
+    #Format: Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
     *       1-11    :       7.115570499
 
-* Structure
 
-### Sample output
+
+### Sample output (Bpp)
 
     #-Check working directory: /home/carushi/ParasoR
     #-Temperature 37 616.321
@@ -43,9 +44,3 @@ In this mode, ParasoR computes a partition function and features shown below.
     *       1       6       0
     *       3       7       1.888145784e-07    
 
-### Bpp
-
-   ParasoR --pre
-
-### Stem probability
-ParasoR --pre --stem
