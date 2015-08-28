@@ -6,9 +6,9 @@
 
 3. [Compilation](https://github.com/carushi/ParasoR/wiki/_Compilation)
 
-4. Rfold model
+4. [Rfold model](https://github.com/carushi/ParasoR/wiki/_Rfold)
 
-5. ParasoR model
+5. [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR)
 
 6. Secondary structure prediction
 
