@@ -10,6 +10,10 @@
 
 5. [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR)
 
-6. Secondary structure prediction
+6. [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction)
+
+8. [Simulation](https://github.com/carushi/ParasoR/wiki/_Simulation)
 
 7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
+
+
