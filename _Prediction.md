@@ -1,12 +1,17 @@
 ### Prediction list:
 
-### 1. Centroid structure (Global)
-### 2. Structure (bpp >= 1/(1+γ)
-### 3. Stem probability
-### 4. Base pairing probability
-### 5. Accessibility
-### 6. RNA profile
-### 7. Profile motif sequence
-### 8. Boundary probability
-### 9. Making database for above features
+### 1. Structure
+### 2. Probability of base pair
+### 3. Motif
+### 4. Making database for above features
 
+Centroid structure (Global)
+Structure (bpp >= 1/(1+γ)
+
+Stem probability
+Base pairing probability
+Boundary probability
+Accessibility
+
+RNA profile
+Profile motif sequence
