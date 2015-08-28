@@ -1,14 +1,27 @@
-## Move to the downloaded folder
+
+### Step:
+
+
+### 1. [Move to src directory in the downloaded folder](#head1)
+### 2. [Make an executable file](#head2)
+### 3. [Test](#head3)
+
+***
+
+## <a name="head1"></a>Move to src directory in the downloaded folder 
+
 
 Type cd (UNIX or Linux) or dir (Windows) command.
 
     cd (target directory)
     dir (target directory)
 
+For example, if ParasoR folder is at /home/carushi/Downloads/ParasoR/,
+
+    cd /home/carushi/Downloads/ParasoR/src
 
 
-
-## Make an executable file.
+## <a name="head2"></a>Make an executable file
 Type make (and make install) command
 
     make
@@ -31,7 +44,7 @@ If you would like to change the location of ParasoR folder, please recompile Par
 
 
 
-##Test
+## <a name="head3"></a>Test
 Run a test script.
 
     make test
@@ -67,5 +80,3 @@ In prob folder, you can find sample structure images.
 
 * prob/Sample0__stem_0_se=0_1748_gamma=1.ps
 * prob/Sample0__prof_0_se=0_1748_gamma=1.ps
-
-
