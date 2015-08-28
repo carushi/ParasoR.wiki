@@ -2,7 +2,7 @@
 
 1. [Requirement](https://github.com/carushi/ParasoR/wiki/_Requirement)
 
-2. Download
+2. [Download](https://github.com/carushi/ParasoR/wiki/_Download)
 
 3. [Compilation](https://github.com/carushi/ParasoR/wiki/_Compilation)
 
@@ -18,4 +18,4 @@
 
 7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
 
-
+8. [Reference](https://github.com/carushi/ParasoR/wiki/_Referenc)
