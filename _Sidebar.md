@@ -10,6 +10,6 @@
 
 5. ParasoR model
 
-6. Analyses
+6. Secondary structure prediction
 
 7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
