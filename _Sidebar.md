@@ -4,7 +4,7 @@
 
 2. Download
 
-3. Compilation
+3. [Compilation](https://github.com/carushi/ParasoR/wiki/_Compilation)
 
 4. Rfold model
 
