@@ -1,6 +1,6 @@
 #ParasoR model (parallel computation)
 
-### Step
+### Step:
 
 ### 1. Divide
 ### 2. Connect
