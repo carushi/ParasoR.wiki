@@ -1,7 +1,7 @@
 #ParasoR model (parallel computation)
 
-##Step
+### Step
 
-### Divide
-### Connect
-### Probability calculation
+### 1. Divide
+### 2. Connect
+### 3. Probability calculation
