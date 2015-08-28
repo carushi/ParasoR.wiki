@@ -22,6 +22,7 @@ In this mode, ParasoR computes a partition function and features shown below.
 ### Acc
 
     ParasoR --pre --acc
+
     Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
     *       1-11    :       7.115570499
 
