@@ -6,6 +6,8 @@
 
 3. [Compilation](https://github.com/carushi/ParasoR/wiki/_Compilation)
 
+4. [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter)
+
 4. [Rfold model](https://github.com/carushi/ParasoR/wiki/_Rfold)
 
 5. [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR)
