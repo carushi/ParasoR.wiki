@@ -4,11 +4,11 @@ Command: ParasoR --pre
 
 In this mode, ParasoR computes a partition function and features shown below.
 
-### 1.[Bpp](#head1)
-### 2.[Stem prob](#head2)
-### 3.[Acc](#head3)
-### 4.[Prof](#head4)
-### 5.[Structure](#head5)
+### 1. [Bpp](#head1)
+### 2. [Stem prob](#head2)
+### 3. [Acc](#head3)
+### 4. [RNA profile](#head4)
+### 5. [Centroid structure](#head5)
 
 ### <a href="head1"></a>Bpp
 
@@ -18,14 +18,14 @@ In this mode, ParasoR computes a partition function and features shown below.
     #Format: * {tab} Left position (1-N) {tab} Right position {tab} Bpp
     *       1       5       6.491984539e-08
 
-### Stem prob
+### <a href="head2"></a>Stem prob
 
     ParasoR --pre --stem
 
     #Format: * {tab} Base (ACGU) {tab} : {tab} Stem prob
     *       A       :       0.002837564766
 
-### Acc
+### <a href="head3"></a>Acc
 
     ParasoR --pre --acc
     ParasoR --pre --acc -w 20
