@@ -1,6 +1,6 @@
 ![logo](https://sites.google.com/site/cawatchm/software/parasor/logo.png)
 
-Let's start!
+Let's start using ParasoR on your own PC!
 
 
 0. Requirement 
@@ -13,6 +13,8 @@ Let's start!
 
 4. ParasoR model
 
-5. Analyses
+5. Secondary structure prediction
 
+6. 
 
+Contact: l {dot} cawaguchi {at} gmail {dot} com
