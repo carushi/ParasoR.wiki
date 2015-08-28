@@ -18,4 +18,4 @@
 
 7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
 
-8. [Reference](https://github.com/carushi/ParasoR/wiki/_Referenc)
+8. [Reference](https://github.com/carushi/ParasoR/wiki/_Reference)
