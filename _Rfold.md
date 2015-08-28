@@ -26,6 +26,11 @@ In this mode, ParasoR computes a partition function and features shown below.
     #Format: * {tab} Base (ACGU) {tab} : {tab} Stem prob
     *       A       :       0.002837564766
 
+    ParasoR --pre --boundary
+
+    #Format: * {tab} Base (ACGU) {tab} : {tab} Boundary prob
+    *       A       :       0.002837564766
+
 ### <a name="head3"></a>Acc
 
     ParasoR --pre --acc
