@@ -19,4 +19,3 @@ Let's start using ParasoR on your own PC!
 
 
 
-Contact: l {dot} cawaguchi {at} gmail {dot} com
