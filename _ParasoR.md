@@ -46,25 +46,32 @@ parallel computation.
 ###Default:
 
 ###Sample:
-    ParasoR --stem -s 1 -e 10
-    ParasoR --stemdb -i 0 -k 2 ...
-    ParasoR --stemdb -i 1 -k 2 ...
-    ParasoR --stemdb -i 2 -k 2 ... # Connect DB
-    ParasoR --stemdb -i 0 -k 2 ... --stdout # Output to stdout
+    ParasoR --stem -s 1 -e 10               # Print stem prob for a limited range.
+    ParasoR --stemdb -i 0 -k 2 ...          # Construct stemd, accd, or profd files.
+    ParasoR --stemdb -i 1 -k 2 ...          #
+    ParasoR --stemdb -i 2 -k 2 ...          # Connect DB of stem, acc, or prof.
+    ParasoR --stemdb --stdout -i 0 -k 2 ... # Output the result to stdout instead of construction of files.
 
 
 ***
 
 ##<a name="head4"></a>Memory-saving mode
-
-* --memory
+ParasoR provides a memory-saving mode to reduce RAM and HD space.
+In memory-saving mode, ParasoR does not construct large temporal douter files.
+In addition, this option also inhibits reading of whole sequences and ParasoR partially stores sequences.
+* --save_memory
+ * ParasoR carries out each procedure with memory-saving mode.
+ * Each divide and connect procedure should be done twice.
+* --init_file
+ * This option is only valid for the connect procedure with memory-saving mode.
+ * With this option, ParasoR removes any intermediate file (shrunk, part, and whole, not including temp_douter).
 
 ###Sample:
-    ParasoR --memory -i 0 -k 2 ...  # 1st cycle constructs shrunk files.
-    ParasoR --memory -i 1 -k 2 ...  # 
-    ParasoR --memory -i 2 -k 2 ...  # 1st connect constructs an inside and outside part file.
-    ParasoR --memory -i 0 -k 2 ...  # 2nd cycle constructs whole files.
-    ParasoR --memory -i 1 -k 2 ...  #
-    ParasoR --memory -i 2 -k 2 ...  # 2nd connect constructs same douter files with those of not-memory-saving mode.
-    ParasoR --memory -s 1 -e 10 ... #
+    ParasoR --save_memory -i 0 -k 2 ...  # 1st cycle constructs shrunk files.
+    ParasoR --save_memory -i 1 -k 2 ...  # 
+    ParasoR --save_memory -i 2 -k 2 ...  # 1st connect constructs an inside and outside part file.
+    ParasoR --save_memory -i 0 -k 2 ...  # 2nd cycle constructs whole files.
+    ParasoR --save_memory -i 1 -k 2 ...  #
+    ParasoR --save_memory -i 2 -k 2 ...  # 2nd connect constructs same douter files with those of not-memory-saving mode.
+    ParasoR --save_memory -s 1 -e 10 ... #
     ParasoR --stemdb -i 0 -k 2 ...  # You can choose memory-saving mode or not for probability calculation independently.
