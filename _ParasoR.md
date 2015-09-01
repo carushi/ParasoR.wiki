@@ -97,9 +97,21 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 
 ##<a name="head5"></a>Recommended job number
 * Assume that ParasoR is compiled with MED precision.
-
+* Memory size: O(N/K+W^2)
+ * To decrease a memory size, use larger K or smaller W.
+ * 
+### Normal mode
+* K=300, W=200, N=250Mb
+* Memory ~ 4GB
+* Time ~ 2days
 
 ![Normal mode](https://sites.google.com/site/cawatchm/software/parasor/chrome.png)
+
+
+### Memory-saving mode
+* K=3000, W=200, N=3Gb
+* Memory ~ 3.3GB
+* Time ~ 18hr
 ![Memory-saving mode](https://sites.google.com/site/cawatchm/software/parasor/genome.png)
 
 
