@@ -70,8 +70,10 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
     ParasoR --save_memory -i 0 -k 2 ...  # 1st cycle constructs shrunk files.
     ParasoR --save_memory -i 1 -k 2 ...  # 
     ParasoR --save_memory -i 2 -k 2 ...  # 1st connect constructs an inside and outside part file.
+
     ParasoR --save_memory -i 0 -k 2 ...  # 2nd cycle constructs whole files.
     ParasoR --save_memory -i 1 -k 2 ...  #
     ParasoR --save_memory -i 2 -k 2 ...  # 2nd connect constructs same douter files with those of not-memory-saving mode.
+
     ParasoR --save_memory -s 1 -e 10 ... #
     ParasoR --stemdb -i 0 -k 2 ...  # You can choose memory-saving mode or not for probability calculation independently.
