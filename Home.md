@@ -9,5 +9,7 @@ For any short sequence, you can instantly try ParasoR analysis by typing command
 ### Fasta file format
     ParasoR --pre --input hoge.fasta
 
+For parallel computation, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
 
+For detailed analyses, please refer [Rfold model](https://github.com/carushi/ParasoR/wiki/_Rfold).
 
