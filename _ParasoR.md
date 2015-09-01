@@ -125,5 +125,8 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 * Memory ~ 3.3GB
 * Time ~ 18hr
 * File size ~ 3000 files of 0.6MB
+
+
+
 ![Memory-saving mode](https://sites.google.com/site/cawatchm/software/parasor/genome.png)
 
