@@ -115,6 +115,8 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 * Memory ~ 4GB
 * Time ~ 2days
 * File size ~ 300 files of 600MB
+
+
 ![Normal mode](https://sites.google.com/site/cawatchm/software/parasor/chrome.png)
 
 
