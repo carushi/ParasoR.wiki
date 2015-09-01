@@ -8,7 +8,9 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
 * -f \[seq\] (Direct input)
 * --input \[filename\] (Fasta file)
  * ParasoR reads a fasta file and calculates secondary structure for each sequence using a header sequence (like ">hoge") as a file prefix.
+
 #### Default: (human p53 mRNA sequence)
+
 #### Sample:
     ParasoR -f UCCCG ...
     ParasoR --input hoge.fasta ...
@@ -18,7 +20,9 @@ ParasoR requires a constraint (W) on the maximal span of base pairs.
 A larger W allows ParasoR to find a larger space of structure.
 But a previous study and our analyses suggest that around 200nt is enough for mRNA structure prediction.
 * --constraint \[W\]
+
 #### Default: 200
+
 #### Sample:
     ParasoR --constraint 100 ...
 
@@ -27,6 +31,9 @@ ParasoR computes RNA secondary structure for a limited range by this option duri
 Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) too.
 * -s \[start position (1-N)\]
 * -e \[end position (1-N)\]
+(N: sequence length)
+
+#### Default: 1, N 
 
 #### Sample:
     ParasoR -s 1 -e 30
