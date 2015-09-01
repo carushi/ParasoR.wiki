@@ -99,6 +99,7 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 To decrease a memory size and calculation time, use larger K or smaller W.
 
 * Assume that ParasoR is compiled with MED precision.
+* [Using HGC super computer](https://supcom.hgc.jp)
 * K: a total number of job (-k)
 * W: maximal span (--constraint)
 * N: sequence length
@@ -113,7 +114,7 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 * K=300, W=200, N=250Mb
 * Memory ~ 4GB
 * Time ~ 2days
-
+* File size ~ 300 files of 600MB
 ![Normal mode](https://sites.google.com/site/cawatchm/software/parasor/chrome.png)
 
 
@@ -121,7 +122,6 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 * K=3000, W=200, N=3Gb
 * Memory ~ 3.3GB
 * Time ~ 18hr
-
+* File size ~ 3000 files of 0.6MB
 ![Memory-saving mode](https://sites.google.com/site/cawatchm/software/parasor/genome.png)
-
 
