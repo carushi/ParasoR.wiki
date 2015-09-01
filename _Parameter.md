@@ -7,7 +7,7 @@
 ### 6. [Text mode](#head6)
 
 ### <a name="head1"></a>Sequence
-ParasoR allows "ACGU(T)N" or "acgun" as a type of nucleotides.
+ParasoR allows [A, C, G, U, T, N, a, c, g, u, n] as a type of nucleotides.
 Other ambiguous characters are automatically translated to N.
 Without any setting, ParasoR computes structures for the human p53 mRNA sequence.
 
