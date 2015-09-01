@@ -29,10 +29,25 @@ Both of them has no incompatible base pairs but they are based on different meas
 (Global)
 Structure 
 
-Stem probability
-Base pairing probability
-Boundary probability
-Accessibility
+***
 
+## Probability of base pair
+
+* Stem probability
+* Base pairing probability
+
+####Default: (bpp)
+####Sample:
+    ParasoR --bpp ...
+    ParasoR --bpp=0.5 ...
+    ParasoR --stem ...
+
+***
+
+## Accessibility
+####Default: (window=10)
+####Sample:
+    ParasoR --acc ...
+    ParasoR --acc -w 20 ...
 RNA profile
 Profile motif sequence
