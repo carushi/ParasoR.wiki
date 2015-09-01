@@ -50,6 +50,7 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 ### File prefix
 ParasoR constructs intermediate output files with a file prefix.
 Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
+
 #### Default:
 #### Sample:
     ParasoR --name test ...
