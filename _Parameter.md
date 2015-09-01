@@ -47,6 +47,7 @@ ParasoR computes RNA secondary structure for a limited range by this option duri
 Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) too.
 * -s \[start position (1-N)\]
 * -e \[end position (1-N)\]
+
 (N: sequence length)
 
 #### Default: 1, N 
@@ -59,7 +60,7 @@ Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) t
 ## <a name="head4"></a>Energy parameter
 ParasoR can parse energy files which follow RNAfold parameter file format (v1 and v2).
 Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
-
+* --energy [file path]
 #### Default: Turner2004
 
 #### Sample:
@@ -71,6 +72,7 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 ## <a name="head5"></a>File prefix
 ParasoR constructs intermediate output files with a file prefix.
 Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
+* --name [prefix]
 
 #### Default:
 
@@ -83,6 +85,7 @@ Any slash (//) is automatically removed from the prefix to avoid a risk of accid
 ## <a name="head6"></a>Text mode
 ParasoR constructs intermediate output files in binary format to save a space of HD.
 With this option, they are stored in a readable format (but somehow a precision decreases).
+* --text
 
 #### Default: (off)
 
