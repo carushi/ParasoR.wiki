@@ -3,11 +3,12 @@ ParasoR includes many mutable variables.
 ### Sequence
 ParasoR allows "ACGU(T)N" or "acgun" as a type of nucleotides.
 Other ambiguous characters are automatically translated to N.
+Without any setting, ParasoR computes structures for the human p53 mRNA sequence.
 
 * -f \[seq\] (Direct input)
 * --input \[filename\] (Fasta file)
  * ParasoR reads a fasta file and calculates secondary structure for each sequence using a header sequence (like ">hoge") as a file prefix.
-
+#### Default: (human p53 mRNA sequence)
 #### Sample:
     ParasoR -f UCCCG ...
     ParasoR --input hoge.fasta ...
@@ -17,7 +18,7 @@ ParasoR requires a constraint (W) on the maximal span of base pairs.
 A larger W allows ParasoR to find a larger space of structure.
 But a previous study and our analyses suggest that around 200nt is enough for mRNA structure prediction.
 * --constraint \[W\]
-
+#### Default: 200
 #### Sample:
     ParasoR --constraint 100 ...
 
@@ -41,13 +42,16 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 
 ### File prefix
 ParasoR constructs intermediate output files with a file prefix.
-
+Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
 #### Default:
 #### Sample:
-    ParasoR --name test
-    ParasoR --name /home/carushi/other/test --cd
+    ParasoR --name test ...
+    ParasoR --name /home/carushi/other/test --cd ...
 
-### Binary or text mode
+### Text mode
+ParasoR constructs intermediate output files in binary format to save a space of HD.
+With this option, they are stored in a readable format (but somehow a precision decreases).
 
+#### Default: (off)
 #### Sample:
-    ParasoR --text
+    ParasoR --text ...
