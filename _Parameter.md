@@ -1,6 +1,6 @@
 ### List:
 ### 1. [Sequence](#head1)
-### 2. [Constraint](#head2)
+### 2. [Maximal span](#head2)
 ### 3. [Start and end position](#head3)
 ### 4. [Energy parameter](#head4)
 ### 5. [File prefix](#head5)
@@ -29,7 +29,7 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
 
 ***
 
-## <a name="head2"></a>Constraint
+## <a name="head2"></a>Maximal span
 ParasoR requires a constraint (W) on the maximal span of base pairs.
 A larger W allows ParasoR to find a larger space of structure.
 But a previous study and our analyses suggest that around 200nt is enough for mRNA structure prediction.
