@@ -76,4 +76,4 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
     ParasoR --save_memory -i 2 -k 2 ...  # 2nd connect constructs same douter files with those of not-memory-saving mode.
 
     ParasoR --save_memory -s 1 -e 10 ... #
-    ParasoR --stemdb -i 0 -k 2 ...  # You can choose memory-saving mode or not for probability calculation independently.
+    ParasoR --stemdb -i 0 -k 2 ...       # You can choose memory-saving mode or not for probability calculation independently.
