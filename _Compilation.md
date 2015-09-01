@@ -21,6 +21,8 @@ For example, if ParasoR folder is at /home/carushi/Downloads/ParasoR/,
     cd /home/carushi/Downloads/ParasoR/src
 
 
+***
+
 ## <a name="head2"></a>Make an executable file
 Type make (and make install) command
 
@@ -42,7 +44,7 @@ During this compilation, ParasoR determines a home directory.
 If you would like to change the location of ParasoR folder, please recompile ParasoR.
 
 
-
+***
 
 ## <a name="head3"></a>Test
 Run a test script.
