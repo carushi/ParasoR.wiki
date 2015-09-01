@@ -1,4 +1,4 @@
-ParasoR contains many mutable variables and you can fit them to your target data.
+### List:
 ### 1. [Sequence](#head1)
 ### 2. [Constraint](#head2)
 ### 3. [Start and end position](#head3)
