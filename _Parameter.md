@@ -6,6 +6,8 @@
 ### 5. [File prefix](#head5)
 ### 6. [Text mode](#head6)
 
+***
+
 ### <a name="head1"></a>Sequence
 ParasoR allows [A, C, G, U, T, N, a, c, g, u, n] as a type of nucleotides.
 Other ambiguous characters are automatically translated to N.
@@ -21,6 +23,8 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
     ParasoR -f UCCCG ...
     ParasoR --input hoge.fasta ...
 
+***
+
 ### <a name="head2"></a>Constraint
 ParasoR requires a constraint (W) on the maximal span of base pairs.
 A larger W allows ParasoR to find a larger space of structure.
@@ -31,6 +35,8 @@ But a previous study and our analyses suggest that around 200nt is enough for mR
 
 #### Sample:
     ParasoR --constraint 100 ...
+
+***
 
 ### <a name="head3"></a>Start and end position
 ParasoR computes RNA secondary structure for a limited range by this option during probability calculation procedure of parallel computation,
@@ -44,6 +50,8 @@ Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) t
 #### Sample:
     ParasoR -s 1 -e 30
 
+***
+
 ### <a name="head4"></a>Energy parameter
 ParasoR can parse energy files which follow RNAfold parameter file format (v1 and v2).
 Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
@@ -54,6 +62,8 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
     ParasoR --energy T
     ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
 
+***
+
 ### <a name="head5"></a>File prefix
 ParasoR constructs intermediate output files with a file prefix.
 Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
@@ -63,6 +73,8 @@ Any slash (//) is automatically removed from the prefix to avoid a risk of accid
 #### Sample:
     ParasoR --name test ...
     ParasoR --name /home/carushi/other/test --cd ...
+
+***
 
 ### <a name="head6"></a>Text mode
 ParasoR constructs intermediate output files in binary format to save a space of HD.
