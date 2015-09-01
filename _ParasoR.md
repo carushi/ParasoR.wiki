@@ -1,7 +1,7 @@
 #ParasoR model 
-
-parallel computation.
-
+When parameters for parallel computation are set, ParasoR does parallel computing.
+Through parallel calculationhese procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters, maximal span, and so on.
+* -i id -k total id
 ### Procedure:
 
 ### 1. [Divide](#head1)
@@ -9,7 +9,6 @@ parallel computation.
 ### 3. [Probability calculation](#head3)
 ### ?. [Memory-saving mode](#head4)
 
-Through these procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters, maximal span, and so on.
 
 ***
 
