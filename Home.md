@@ -5,7 +5,7 @@ _Let's start using ParasoR and genome-wide RNA structure prediction on your own 
 
 For any short sequence,
 
-you can instantly try ParasoR analysis by typing command lines below.
+you can instantly try ParasoR analysis by command lines shown below.
 
 ### Direct input
     ParasoR --pre -f UCCCG
