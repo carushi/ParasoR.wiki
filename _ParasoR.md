@@ -97,9 +97,13 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 
 ##<a name="head5"></a>Recommended job number
 * Assume that ParasoR is compiled with MED precision.
-* Memory size: O(N/K+W^2)
- * To decrease a memory size, use larger K or smaller W.
- * 
+* Memory size
+ * Normal: O(N+N/K+W^2), Memory-saving: O(N/K+W^2)
+* Calculation time
+ * Normal: O(NW^2/K+NW), Memory-saving: O(NW^2/K+KW^2+N)
+* To decrease a memory size and calculation time, use larger K or smaller W.
+
+
 ### Normal mode
 * K=300, W=200, N=250Mb
 * Memory ~ 4GB
