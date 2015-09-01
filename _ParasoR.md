@@ -17,8 +17,8 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 ### 3. [Probability calculation](#head3)
 
 ### Information:
-### [Memory-saving mode](#head4)
-### [Recommended job number](#head5)
+### 1. [Memory-saving mode](#head4)
+### 2. [Recommended job number](#head5)
 
 
 ***
@@ -96,4 +96,7 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 ***
 
 ##<a name="head5"></a>Recommended job number
+* Assume that ParasoR is compiled with MED precision.
 
+
+[TM](https://sites.google.com/site/cawatchm/software/parasor/TimeAndMemory.png)
