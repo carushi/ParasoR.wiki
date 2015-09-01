@@ -99,6 +99,9 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 To decrease a memory size and calculation time, use larger K or smaller W.
 
 * Assume that ParasoR is compiled with MED precision.
+* K: a total number of job (-k)
+* W: maximal span (--constraint)
+* N: sequence length
 * Memory size
  * Normal: O(N+N/K+W^2), Memory-saving: O(N/K+W^2)
 * Calculation time
