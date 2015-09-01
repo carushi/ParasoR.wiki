@@ -1,6 +1,7 @@
 ![logo](https://sites.google.com/site/cawatchm/software/parasor/logo.png)
 
-Let's start using ParasoR and genome-wide RNA structure prediction on your own PC!
+_Let's start using ParasoR and genome-wide RNA structure prediction on your own PC!_
+***
 
 For any short sequence,
 
@@ -13,5 +14,5 @@ you can instantly try ParasoR analysis by typing command lines below.
 
 About parallel computation for long sequences, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
 
-For detailed analyses, please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction).
+For detailed analyses, please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction) and [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter).
 
