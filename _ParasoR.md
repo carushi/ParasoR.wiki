@@ -26,10 +26,13 @@ parallel computation.
 *** 
 
 ##<a name="head2"></a>Connect
+ParasoR needs to run the connect procedure after finishing of all divide procedures.
+
 * --connect
 * -i K -k K
 
 ###Default:
+
 ###Sample:
     ParasoR -i 2 -k 2 ...
     ParasoR --connect ...
