@@ -1,5 +1,5 @@
 #ParasoR model 
-When parameters for parallel computation are set, ParasoR does parallel computing.
+When you set parameters for parallel computation shown below, ParasoR does parallel computing.
 
 * -i \[id (0-(K-1))\]
  * This option indicates job id and each job can run independently in divide procedure.
