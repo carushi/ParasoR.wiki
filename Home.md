@@ -2,6 +2,12 @@
 
 Let's start using ParasoR and genome-wide RNA structure prediction on your own PC!
 
+For any short sequence, you can instantly try ParasoR analysis by typing command lines below.
+
+### Direct input
+    ParasoR --pre -f UCCCG
+### Fasta file format
+    ParasoR --pre --input hoge.fasta
 
 
 
