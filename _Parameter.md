@@ -16,12 +16,16 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
 * -f \[seq\] (Direct input)
 * --input \[filename\] (Fasta file)
  * ParasoR reads a fasta file and calculates secondary structure for each sequence using a header sequence (like ">hoge") as a file prefix.
+* -r
+ * This option indicates a calculation of reverse complementary sequences and it is invalid for memory-saving mode.
+
 
 #### Default: (human p53 mRNA sequence)
 
 #### Sample:
     ParasoR -f UCCCG ...
     ParasoR --input hoge.fasta ...
+    ParasoR -r
 
 ***
 
