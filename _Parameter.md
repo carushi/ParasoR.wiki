@@ -22,20 +22,27 @@ But a previous study and our analyses suggest that around 200nt is enough for mR
     ParasoR --constraint 100 ...
 
 ### Start and end position
-This 
-For probability calculation of parallel computation,
+ParasoR computes RNA secondary structure for a limited range by this option during probability calculation procedure of parallel computation,
 Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) too.
+* -s \[start position (1-N)\]
+* -e \[end position (1-N)\]
+
 #### Sample:
     ParasoR -s 1 -e 30
 
 ### Energy parameter
+ParasoR can parse energy files which follow RNAfold parameter file format (v1 and v2).
+Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
 
+#### Default: Turner2004
 #### Sample:
     ParasoR --energy T
     ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
 
 ### File prefix
+ParasoR constructs intermediate output files with a file prefix.
 
+#### Default:
 #### Sample:
     ParasoR --name test
     ParasoR --name /home/carushi/other/test --cd
