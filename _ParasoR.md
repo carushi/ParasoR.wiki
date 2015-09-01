@@ -15,8 +15,10 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 ### 1. [Divide](#head1)
 ### 2. [Connect](#head2)
 ### 3. [Probability calculation](#head3)
-### ?. [Memory-saving mode](#head4)
-### ?. [Recommended job number]
+
+### Information:
+### [Memory-saving mode](#head4)
+### [Recommended job number](#head5)
 
 
 ***
