@@ -1,5 +1,9 @@
 #ParasoR model 
 When parameters for parallel computation are set, ParasoR does parallel computing.
+
+* -i id -k K
+
+(K: a number of divided jobs)
 Through parallel calculationhese procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters, maximal span, and so on.
 * -i id -k total id
 ### Procedure:
@@ -21,8 +25,8 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 ###Default:
 
 ###Sample:
-    ParasoR -i 0 -k 2 ...
-    ParasoR -i 1 -k 2 ...
+    ParasoR -i 0 -k 2 ... # Run in cluster 1
+    ParasoR -i 1 -k 2 ... # Run in cluster 2 
 
 *** 
 
