@@ -99,6 +99,8 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 * Assume that ParasoR is compiled with MED precision.
 
 
-![TM](https://sites.google.com/site/cawatchm/software/parasor/TimeAndMemory.png)
+![Normal mode](https://sites.google.com/site/cawatchm/software/parasor/chrome.png)
+![Memory-saving mode](https://sites.google.com/site/cawatchm/software/parasor/genome.png)
+
 
 
