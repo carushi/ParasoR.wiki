@@ -36,7 +36,7 @@ parallel computation.
 
 ***
 
-##<a name="head3></a>Probability calculation
+##<a name="head3"></a>Probability calculation
 
 * -s 1 -e N
  *
