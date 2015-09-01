@@ -118,6 +118,7 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 * K=3000, W=200, N=3Gb
 * Memory ~ 3.3GB
 * Time ~ 18hr
+
 ![Memory-saving mode](https://sites.google.com/site/cawatchm/software/parasor/genome.png)
 
 
