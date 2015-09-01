@@ -9,7 +9,8 @@ parallel computation.
 ### 3. [Probability calculation](#head3)
 ### ?. [Memory-saving mode](#head4)
 
-Through these procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters,  and so on.
+Through these procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters, maximal span, and so on.
+
 ***
 
 ##<a name="head1"></a>Divide
