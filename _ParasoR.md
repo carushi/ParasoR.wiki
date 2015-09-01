@@ -1,11 +1,14 @@
 #ParasoR model 
 When parameters for parallel computation are set, ParasoR does parallel computing.
 
-* -i id -k K
+* -i \[id (0-(K-1))\]
+ * This option indicates job id and each job can run independently in divide procedure.
+* -k \[total jobs (K) \]
+ * K is a number of divided jobs.
+ * The larger K decreases a size of required memory for each job.
 
-(K: a number of divided jobs)
 Through parallel calculationhese procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters, maximal span, and so on.
-* -i id -k total id
+
 ### Procedure:
 
 ### 1. [Divide](#head1)
