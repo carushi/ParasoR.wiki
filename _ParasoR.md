@@ -18,13 +18,14 @@ parallel computation.
 (K is the number of computer nodes)
 
 ###Default:
+
 ###Sample:
     ParasoR -i 0 -k 2 ...
     ParasoR -i 1 -k 2 ...
 
 *** 
 
-##<a name="head2></a>Connect
+##<a name="head2"></a>Connect
 * --connect
 * -i K -k K
 
