@@ -1,6 +1,12 @@
 ParasoR includes many mutable variables.
+### [Sequence](#head1)
+### Constraint
+### Start and end position
+### Energy parameter
+### File prefix
+### Text mode
 
-### Sequence
+### <a name="head1"></a>Sequence
 ParasoR allows "ACGU(T)N" or "acgun" as a type of nucleotides.
 Other ambiguous characters are automatically translated to N.
 Without any setting, ParasoR computes structures for the human p53 mRNA sequence.
@@ -43,6 +49,7 @@ ParasoR can parse energy files which follow RNAfold parameter file format (v1 an
 Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
 
 #### Default: Turner2004
+
 #### Sample:
     ParasoR --energy T
     ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
@@ -52,6 +59,7 @@ ParasoR constructs intermediate output files with a file prefix.
 Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
 
 #### Default:
+
 #### Sample:
     ParasoR --name test ...
     ParasoR --name /home/carushi/other/test --cd ...
@@ -61,5 +69,6 @@ ParasoR constructs intermediate output files in binary format to save a space of
 With this option, they are stored in a readable format (but somehow a precision decreases).
 
 #### Default: (off)
+
 #### Sample:
     ParasoR --text ...
