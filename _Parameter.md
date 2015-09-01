@@ -1,10 +1,10 @@
-ParasoR includes many mutable variables.
-### [Sequence](#head1)
-### Constraint
-### Start and end position
-### Energy parameter
-### File prefix
-### Text mode
+ParasoR contains many mutable variables and you can fit them to your target data.
+### 1. [Sequence](#head1)
+### 2. [Constraint](#head2)
+### 3. [Start and end position](#head3)
+### 4. [Energy parameter](#head4)
+### 5. [File prefix](#head5)
+### 6. [Text mode](#head6)
 
 ### <a name="head1"></a>Sequence
 ParasoR allows "ACGU(T)N" or "acgun" as a type of nucleotides.
@@ -21,7 +21,7 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
     ParasoR -f UCCCG ...
     ParasoR --input hoge.fasta ...
 
-### Constraint
+### <a name="head2"></a>Constraint
 ParasoR requires a constraint (W) on the maximal span of base pairs.
 A larger W allows ParasoR to find a larger space of structure.
 But a previous study and our analyses suggest that around 200nt is enough for mRNA structure prediction.
@@ -32,7 +32,7 @@ But a previous study and our analyses suggest that around 200nt is enough for mR
 #### Sample:
     ParasoR --constraint 100 ...
 
-### Start and end position
+### <a name="head3"></a>Start and end position
 ParasoR computes RNA secondary structure for a limited range by this option during probability calculation procedure of parallel computation,
 Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) too.
 * -s \[start position (1-N)\]
@@ -44,7 +44,7 @@ Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) t
 #### Sample:
     ParasoR -s 1 -e 30
 
-### Energy parameter
+### <a name="head4"></a>Energy parameter
 ParasoR can parse energy files which follow RNAfold parameter file format (v1 and v2).
 Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
 
@@ -54,7 +54,7 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
     ParasoR --energy T
     ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
 
-### File prefix
+### <a name="head5"></a>File prefix
 ParasoR constructs intermediate output files with a file prefix.
 Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
 
@@ -64,7 +64,7 @@ Any slash (//) is automatically removed from the prefix to avoid a risk of accid
     ParasoR --name test ...
     ParasoR --name /home/carushi/other/test --cd ...
 
-### Text mode
+### <a name="head6"></a>Text mode
 ParasoR constructs intermediate output files in binary format to save a space of HD.
 With this option, they are stored in a readable format (but somehow a precision decreases).
 
