@@ -16,6 +16,7 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 ### 2. [Connect](#head2)
 ### 3. [Probability calculation](#head3)
 ### ?. [Memory-saving mode](#head4)
+### ?. [Recommended job number]
 
 
 ***
@@ -89,3 +90,8 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 
     ParasoR --save_memory -s 1 -e 10 ... #
     ParasoR --stemdb -i 0 -k 2 ...       # You can choose memory-saving mode or not for probability calculation independently.
+
+***
+
+##<a name="head5"></a>Recommended job number
+
