@@ -53,7 +53,7 @@ Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) t
 #### Default: (s=1,e=N)
 
 #### Sample:
-    ParasoR -s 1 -e 30
+    ParasoR -s 1 -e 30 ...
 
 ***
 
@@ -65,8 +65,8 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 #### Default: (energy=Turner2004, T=37)
 
 #### Sample:
-    ParasoR --energy T
-    ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
+    ParasoR --energy T ...
+    ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par ....
 
 ***
 
