@@ -45,6 +45,9 @@ ParasoR finally constructs two files; 1) [prefix]douter_inside_[maximal span] an
 
 * --connect
 * -i [ total jobs (K) ] -k K
+* -t
+ * Usually, intermediate files made in divide procedures would be removed after connect procedure.
+ * This option prevents their removals.
 
 ###Default:
 
