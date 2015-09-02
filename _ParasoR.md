@@ -24,10 +24,12 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 ***
 
 ##<a name="head1"></a>Divide
-
-* -i
-* -k
-(K is the number of computer nodes)
+It is a default procedure when an option _i_ and _k_ has a value.
+When you would like to divide a calculation into K jobs, you are able to run each job independently.
+For example, if you have two clusters, job 0 can be run in cluster 1 and job 1 in cluster 2.
+Then, they create files whose name are like "outer/[prefix]temp_douter_inside_[job id]_[total jobs]_[maximal span]" and "outer/[prefix]temp_douter_outside_[job id]_[total jobs]_[maximal span]".
+* -i \[ id (0-(K-1)) \]
+* -k \[ total jobs (K) \]
 
 ###Default:
 
@@ -39,9 +41,10 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 
 ##<a name="head2"></a>Connect
 ParasoR needs to run the connect procedure after finishing of all divide procedures.
+ParasoR finally constructs two files; 1) [prefix]douter_inside_[maximal span] and 2) [prefix]douter_outside_[maximal span].
 
 * --connect
-* -i K -k K
+* -i [ total jobs (K) ] -k K
 
 ###Default:
 
@@ -52,11 +55,14 @@ ParasoR needs to run the connect procedure after finishing of all divide procedu
 ***
 
 ##<a name="head3"></a>Probability calculation
+Based on connected files, ParasoR calculates many structure features.
+To select a feature, please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction).
 
-* -s 1 -e N
- *
-* --stemdb
- * invalid for bpp.
+* -s [start (1-N)] -e [end (1-N)]
+ * ParasoR computes a selected feature from s to e position.
+* --stemdb -i [job id] -k [ total jobs (K) ]
+ * ParasoR computes stem prob instead of bpp with this option.
+ * With this option, a sequence is automatically divided into K fragments and regional structures are computed.
 
 ###Default:
 
@@ -114,7 +120,7 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 * K=300, W=200, N=250Mb
 * Memory ~ 4GB
 * Time ~ 2days
-* File size ~ 300 files of 600MB
+* File size ~ 300 files of 1.3GB
 
 
 ![Normal mode](https://sites.google.com/site/cawatchm/software/parasor/chrome.png)
@@ -129,4 +135,3 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 
 
 ![Memory-saving mode](https://sites.google.com/site/cawatchm/software/parasor/genome.png)
-
