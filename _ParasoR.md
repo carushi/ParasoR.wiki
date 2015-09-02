@@ -61,7 +61,7 @@ ParasoR finally constructs two files; 1) [prefix]douter_inside_[maximal span] an
 Based on connected files, ParasoR calculates many structure features.
 To select a feature, please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction).
 
-* -s [start (1-N)] -e [end (1-N)]
+* -s [start (1-N)] -e [end (s-N)]
  * ParasoR computes a selected feature from s to e position.
 * --stemdb -i [job id] -k [ total jobs (K) ]
  * ParasoR computes stem prob instead of bpp with this option.
