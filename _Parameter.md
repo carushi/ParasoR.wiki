@@ -45,8 +45,8 @@ But a previous study and our analyses suggest that around 200nt is enough for mR
 ## <a name="head3"></a>Start and end position
 ParasoR computes RNA secondary structure for a limited range by this option during probability calculation procedure of parallel computation,
 Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) too.
-* -s \[start position (1-N)\]
-* -e \[end position (s-N)\]
+* -s \[ start position (1-N) \]
+* -e \[ end position (s-N) \]
 
 (N: sequence length)
 
