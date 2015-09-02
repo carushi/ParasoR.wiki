@@ -73,7 +73,9 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 ## <a name="head5"></a>File prefix
 ParasoR constructs intermediate output files with a file prefix.
 Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
+If you would like to use other locations, please confirm that they have a same directory structure such as an outer and prob directory.
 * --name [prefix]
+* --cd
 
 #### Default:
 
