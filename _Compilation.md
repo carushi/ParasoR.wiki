@@ -26,18 +26,17 @@ For example, if ParasoR folder is at /home/carushi/Downloads/ParasoR/,
 ## <a name="head2"></a>Make an executable file
 Type make (and make install) command
 
+    ./configure
     make
     make install    
 
 
 A variable **VAR** alternates a float precision.
 
-Also c++0x is allowed to be used for ParasoR compilation as follows.
-
-    make C++11=c++0x VAR=LONG
-    # use c++0x and long double.
-    make C++11=c++11 VAR=SHORT
-    # use c++11 and float.
+    make VAR=LONG
+    # use long double.
+    make VAR=SHORT
+    # use float.
 
 During this compilation, ParasoR determines a home directory.
 
@@ -48,10 +47,6 @@ If you would like to change the location of ParasoR folder, please recompile Par
 
 ## <a name="head3"></a>Test
 Run a test script.
-
-    make test
-
-Or
 
     sh check.sh
 
