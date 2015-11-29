@@ -43,6 +43,16 @@ During this compilation, ParasoR determines a home directory.
 If you would like to change the location of ParasoR folder, please recompile ParasoR.
 
 
+In addition, if you can never compile by above-mentioned processes,
+you can also try a primitive makefile (stored as "_Makefile") as follows.
+
+    cd src/
+    rm Makefile
+    mv _Makefile Makefile
+    make
+    make install
+
+
 ***
 
 ## <a name="head3"></a>Test
