@@ -58,6 +58,7 @@ you can also try a primitive makefile (stored as "_Makefile") as follows.
 ## <a name="head3"></a>Test
 Run a test script.
 
+    cd src/
     sh check.sh
 
 
