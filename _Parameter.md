@@ -62,6 +62,7 @@ ParasoR can parse energy files which follow RNAfold parameter file format (v1 an
 Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
 * --energy [file path]
 * -T [temperature]
+
 #### Default: (energy=Turner2004, T=37)
 
 #### Sample:
