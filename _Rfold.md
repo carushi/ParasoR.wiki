@@ -7,7 +7,7 @@
 ### 1. [Bpp](#head1)
 ### 2. [Stem prob](#head2)
 ### 3. [Acc](#head3)
-### 4. [RNA profile](#head4)
+### 4. [Structure profiles](#head4)
 ### 5. [Centroid structure](#head5)
 ### 6. [Sample output](#head6)
 
@@ -39,7 +39,7 @@
     #Format: Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
     *       1-11    :       7.115570499
 
-### <a name="head4"></a>RNA profile
+### <a name="head4"></a>Structure profiles
 
     ParasoR --pre --prof
     
