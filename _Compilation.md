@@ -47,10 +47,8 @@ In addition, if you can never compile by above-mentioned processes,
 you can also try a primitive makefile (stored as "_Makefile") as follows.
 
     cd src/
-    rm Makefile
-    mv _Makefile Makefile
-    make
-    make install
+    make -f _Makefile
+    make install -f _Makefile
 
 
 ***
