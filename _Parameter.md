@@ -31,14 +31,17 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
 
 ## <a name="head2"></a>Maximal span
 ParasoR requires a constraint (W) on the maximal span of base pairs.
+
+
 A larger W allows ParasoR to find a larger space of structure.
-But a previous study and our analyses suggest that around 200nt is enough for mRNA structure prediction.
+But our previous study suggests that 200 nt is enough for mRNA structure prediction compared to 1000 nt.
 * --constraint \[W\]
 
 #### Default: 200
 
 #### Sample:
     ParasoR --constraint 100 ...
+\* Warning: A base pair for <b>a hairpin loop of 3-nt long</b> is considered with <b>W=4</b>. 
 
 ***
 
