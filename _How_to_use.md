@@ -27,3 +27,5 @@ Rab
 Arf
 ...
 ```
+
+* MADscan also supports '\n', '\r', and '\r\n' as a newline character.
