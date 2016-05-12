@@ -97,8 +97,8 @@ In addition, ParasoR appends name specifiers when reading multi FASTA format.
 ***
 
 ## <a name="head6"></a>Text mode
-ParasoR constructs intermediate output files in binary format to save a space of HD.
-With this option, they are stored in a readable format (but somehow a precision decreases).
+ParasoR constructs intermediate output files in binary format to save file space.
+With this option, they are stored in a readable format (and a precision simultaneously decreases).
 * --text
 
 #### Default: (off)
