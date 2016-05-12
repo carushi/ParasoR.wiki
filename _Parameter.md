@@ -23,9 +23,9 @@ Without any setting, ParasoR computes structures for the human p53 mRNA sequence
 #### Default: (human p53 mRNA sequence)
 
 #### Sample:
-    ParasoR -f UCCCG ... 
-    ParasoR --input hoge.fasta ...
-    ParasoR -r ...
+    ParasoR -f UCCCG 
+    ParasoR --input hoge.fasta
+    ParasoR -r -f UCCCG
 
 ***
 
@@ -40,7 +40,7 @@ But our previous study suggests that 200 nt is enough for mRNA structure predict
 #### Default: 200
 
 #### Sample:
-    ParasoR --constraint 100 ...
+    ParasoR --constraint 100
 * Warning:
  * All possible structures are covered when W=N-1.
  * A base pair for <b>a hairpin loop of 3-nt long</b> can be considered with <b>W=4</b>. 
@@ -58,7 +58,7 @@ Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) t
 #### Default: (s=1,e=N)
 
 #### Sample:
-    ParasoR -s 1 -e 30 ...
+    ParasoR -s 1 -e 30
 
 ***
 
@@ -71,8 +71,8 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 #### Default: (energy=Turner2004, T=37)
 
 #### Sample:
-    ParasoR --energy T ...
-    ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par ....
+    ParasoR --energy T
+    ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
 
 ***
 
@@ -91,8 +91,8 @@ In addition, ParasoR appends name specifiers when reading multi FASTA format.
 #### Default:
 
 #### Sample:
-    ParasoR --name test ...
-    ParasoR --name /home/carushi/other/test --cd ...
+    ParasoR --name test
+    ParasoR --name /home/carushi/other/test --cd
 
 ***
 
@@ -104,4 +104,4 @@ With this option, they are stored in a readable format (but somehow a precision 
 #### Default: (off)
 
 #### Sample:
-    ParasoR --text ...
+    ParasoR --text
