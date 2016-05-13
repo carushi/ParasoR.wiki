@@ -47,7 +47,19 @@ Structure
 ## Accessibility
 ####Default: (window=10)
 ####Sample:
-    ParasoR --acc ...
-    ParasoR --acc -w 20 ...
-RNA profile
-Profile motif sequence
+    ParasoR --acc
+    ParasoR --acc -w 20
+
+## Motif
+RNA profiles represent a loop probability of each loop type (Bulge, Outer=Exterior, Hairpin, Multi, Stem, and Interior).
+A profile motif sequence shows the first letter of the loop name based on the highest RNA profiles at each position.
+####Default:
+####Sample:
+    ParasoR --prof
+    ParasoR --motif
+## Boundary probability
+A boundary probability corresponds to the probability that there is no base pair with its right side at each position.
+
+####Default: 
+####Sample:
+    ParasoR --pre --boundary
