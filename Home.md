@@ -14,6 +14,11 @@ you can instantly try ParasoR analysis by command lines as below.
 
 About parallel computation for long sequences, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
 
+[Caution] A calculation of short sequences (shorter than 2 x maximal span) is reported to be not finished in ParasoR mode v1.0 due to the file name inconsistency.
+
+
+
+
 For detailed analyses, 
 
 please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction) and [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter).
