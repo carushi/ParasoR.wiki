@@ -43,7 +43,7 @@ But our previous study suggests that 200 nt is enough for mRNA structure predict
     ParasoR --constraint 100
 * Warning:
  * All possible structures are covered when W=N-1.
- * A base pair for <b>a hairpin loop of 3-nt long</b> can be considered with <b>W=4</b>. 
+ * A base pair for <b>a hairpin loop of 3-nt long</b> can be considered when <b>W=4</b>. 
 
 ***
 
