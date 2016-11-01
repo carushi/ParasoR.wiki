@@ -38,7 +38,8 @@
 
     #Format: Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
     *       1-11    :       7.115570499
-    # Energy to make 1-11th bases accessible (with the option "-w 10")
+
+    #Energy to make 1-11th bases accessible (with the option "-w 10")
 
 ### <a name="head4"></a>Structure profiles
 
