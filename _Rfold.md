@@ -33,7 +33,7 @@ Output base pairing probability for the possible base pair within the range of t
     *       A       :       0.002837564766
 
 ### <a name="head3"></a>Acc
-Output accessible energies for each window size subsequence.
+Output accessible energies for each window-size subsequence.
 
     ParasoR --pre --acc
     ParasoR --pre --acc -w 20
