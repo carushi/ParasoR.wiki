@@ -42,8 +42,8 @@ Output accessible energies for each window size subsequence.
     *       1-11    :       7.115570499
 
     # Energy to make 1-11th bases accessible (with the option "-w 10")
-    # It can be also converted to the accessible probability P following the equation,
-    #     Energy = - (37+273.15)*(1.98717) ln P /1000.
+It can be also converted to the accessible probability P following the equation,
+* Energy = - (37+273.15)*(1.98717) ln P /1000.
 
 ### <a name="head4"></a>Structure profiles
 
