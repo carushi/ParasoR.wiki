@@ -9,9 +9,9 @@
 ***
 
 ## <a name="head1"></a>Sequence
-ParasoR allows [A, C, G, U, T, N, a, c, g, u, n] as a type of nucleotides.
+ParasoR allows [A, C, G, U, T, N, a, c, g, u, t, n] as a type of nucleotides.
 Other ambiguous characters are automatically translated to N.
-Without any setting, ParasoR computes structures for the human p53 mRNA sequence.
+Without any setting, ParasoR computes structures for the human p53 mRNA sequence as a default.
 
 * -f \[seq\] (Direct input)
 * --input \[filename\] (Fasta file)
