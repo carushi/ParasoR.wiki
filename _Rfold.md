@@ -12,6 +12,7 @@
 ### 6. [Sample output](#head6)
 
 ### <a name="head1"></a>Bpp
+Output base pairing probability for the possible base pair within the range of the maximal span.
 
     ParasoR --pre
     ParasoR --pre --bpp=0.1 # Output only Bpp >= 0.1
@@ -32,6 +33,7 @@
     *       A       :       0.002837564766
 
 ### <a name="head3"></a>Acc
+Output accessible energies for each window size subsequence.
 
     ParasoR --pre --acc
     ParasoR --pre --acc -w 20
@@ -40,6 +42,8 @@
     *       1-11    :       7.115570499
 
     #Energy to make 1-11th bases accessible (with the option "-w 10")
+    #It can be converted to the accessible probability P following the equation,
+    # Energy = - (37+273.15)*(1.98717) ln P /1000.
 
 ### <a name="head4"></a>Structure profiles
 
