@@ -109,7 +109,7 @@ To decrease a memory size and calculation time, use larger K or smaller W.
 
 * Assume that ParasoR is compiled with MED precision.
 * [Using HGC super computer](https://supcom.hgc.jp)
-* K: a total number of job (-k)
+* K: total job number (-k)
 * W: maximal span (--constraint)
 * N: sequence length
 * Memory size
