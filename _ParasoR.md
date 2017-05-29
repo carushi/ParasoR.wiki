@@ -1,4 +1,4 @@
-#ParasoR model 
+# ParasoR model 
 When you set parameters for parallel computation shown below, ParasoR does parallel computing.
 
 * -i \[ id (0-(K-1)) \]
@@ -23,7 +23,7 @@ Through parallel calculationhese procedures, ParasoR requires the same setting o
 
 ***
 
-##<a name="head1"></a>Divide
+## <a name="head1"></a>Divide
 It is a default procedure when an option _i_ and _k_ has a value.
 When you would like to divide a calculation into K jobs, you are able to run each job independently.
 For example, if you have two clusters, job 0 can be run in cluster 1 and job 1 in cluster 2.
@@ -31,15 +31,15 @@ Then, they create files whose name are like "outer/[prefix]temp_douter_inside_[j
 * -i \[ id (0-(K-1)) \]
 * -k \[ total jobs (K) \]
 
-###Default:
+### Default:
 
-###Sample:
+### Sample:
     ParasoR -i 0 -k 2 ... # Run in cluster 1
     ParasoR -i 1 -k 2 ... # Run in cluster 2 
 
 *** 
 
-##<a name="head2"></a>Connect
+## <a name="head2"></a>Connect
 ParasoR needs to run the connect procedure after finishing of all divide procedures.
 ParasoR finally constructs two files; 1) [prefix]douter_inside_[maximal span] and 2) [prefix]douter_outside_[maximal span].
 
@@ -49,15 +49,15 @@ ParasoR finally constructs two files; 1) [prefix]douter_inside_[maximal span] an
  * Usually, intermediate files made in divide procedures would be removed after connect procedure.
  * This option prevents their removals.
 
-###Default:
+### Default:
 
-###Sample:
+### Sample:
     ParasoR -i 2 -k 2 ...
     ParasoR --connect ...
 
 ***
 
-##<a name="head3"></a>Probability calculation
+## <a name="head3"></a>Probability calculation
 Based on connected files, ParasoR calculates many structure features.
 To select a feature, please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction).
 
@@ -67,9 +67,9 @@ To select a feature, please refer [Secondary structure prediction](https://githu
  * ParasoR computes stem prob instead of bpp with this option.
  * With this option, a sequence is automatically divided into K fragments and regional structures are computed.
 
-###Default:
+### Default:
 
-###Sample:
+### Sample:
     ParasoR --stem -s 1 -e 10               # Print stem prob for a limited range.
     ParasoR --stemdb -i 0 -k 2 ...          # Construct stemd, accd, or profd files.
     ParasoR --stemdb -i 1 -k 2 ...          #
@@ -79,7 +79,7 @@ To select a feature, please refer [Secondary structure prediction](https://githu
 
 ***
 
-##<a name="head4"></a>Memory-saving mode
+## <a name="head4"></a>Memory-saving mode
 ParasoR provides a memory-saving mode to reduce RAM and HD space.
 In memory-saving mode, ParasoR does not construct large temporal douter files.
 In addition, this option also inhibits reading of whole sequences and ParasoR partially stores sequences.
@@ -90,7 +90,7 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
  * This option is only valid for the connect procedure with memory-saving mode.
  * With this option, ParasoR removes any intermediate file (shrunk, part, and whole, not including temp_douter).
 
-###Sample:
+### Sample:
     ParasoR --save_memory -i 0 -k 2 ...  # 1st cycle constructs shrunk files.
     ParasoR --save_memory -i 1 -k 2 ...  # 
     ParasoR --save_memory -i 2 -k 2 ...  # 1st connect constructs an inside and outside part file.
@@ -104,7 +104,7 @@ In addition, this option also inhibits reading of whole sequences and ParasoR pa
 
 ***
 
-##<a name="head5"></a>Recommended job number
+## <a name="head5"></a>Recommended job number
 To decrease a memory size and calculation time, use larger K or smaller W.
 
 * Assume that ParasoR is compiled with MED precision.
