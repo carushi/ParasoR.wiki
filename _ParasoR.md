@@ -5,8 +5,8 @@ When you set parameters for parallel computation shown below, ParasoR does paral
  * This option indicates a job id.
  * Each job can run independently in divide procedure.
 * -k \[ total jobs (K) \]
- * K is a number of divided jobs.
- * The larger K decreases a size of required memory for each job.
+ * K is the number of divided jobs.
+ * The larger K decreases the size of required memory for each job.
 
 Through parallel calculationhese procedures, ParasoR requires the same setting of file prefix, text or binary mode, energy parameters, maximal span, and so on.
 
