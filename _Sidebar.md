@@ -4,6 +4,8 @@
 
 2. [Download](https://github.com/carushi/ParasoR/wiki/_Download)
 
+3. [Tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial)
+
 3. [Compilation](https://github.com/carushi/ParasoR/wiki/_Compilation)
 
 4. [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter)
