@@ -2,17 +2,17 @@
 When you set parameters for parallel computation shown below, ParasoR does parallel computing.
 
 * -i \[ id (0-(K-1)) \]
- * This option indicates a job id.
- * Each job can run independently in divide procedure.
+  * This option indicates a job id.
+  * Each job can run independently in divide procedure.
 * -k \[ total jobs (K) \]
- * K is the number of divided jobs.
- * The larger K decreases the size of required memory for each job.
+  * K is the number of divided jobs.
+  * The larger K decreases the size of required memory for each job.
 
 The way of parallelisation in ParasoR is based on SPMD technique (single program, multiple data), in which structure prediction of a long sequence is just distributed into multiple jobs.
-This is very simple technique so that ParasoR has no dependency on MPI, OpenMP, or multithreading libraries.
+This is very simple technique so that **ParasoR has no dependency on MPI, OpenMP, or multithreading libraries**.
 ParasoR is, thus, suitable to be run on SGE (UGE) as well as personal computers.
-However, there is still some dependency on job orders (Divide, Connect, and probability calculation procedures) to obtain a result of globally consistent folding.
-It is also necessary to use the same setting of file prefix, text or binary mode, energy parameters, and maximal span through these three procedures.
+However, there is still **some dependency on job orders** (Divide, Connect, and probability calculation procedures) to obtain a result of globally consistent folding.
+It is also **necessary to use the same setting through these three procedures**, for example, file prefix, text or binary mode, energy parameters, and maximal span.
 
 ### Procedure:
 
