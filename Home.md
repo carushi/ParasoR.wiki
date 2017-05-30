@@ -7,10 +7,10 @@ For any short sequence,
 
 you can instantly try ParasoR analysis using command lines shown below.
 
-### Direct input
+```
     ParasoR --pre -f UCCCG
-### Fasta file format
     ParasoR --pre --input hoge.fasta
+```
 
 **Here is a [tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial) for trial.**
 
