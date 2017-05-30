@@ -1,3 +1,2 @@
 ## Run computation
-
-Sequence: ACCCU
+* Sequence: ACCCU
