@@ -1,4 +1,4 @@
-### List:
+## List:
 ### 1. [Sequence](#head1)
 ### 2. [Maximal span](#head2)
 ### 3. [Start and end position](#head3)
@@ -48,7 +48,7 @@ But our previous study suggests that 200 nt is enough for mRNA structure predict
 ***
 
 ## <a name="head3"></a>Start and end position
-ParasoR computes RNA secondary structure for a limited range by this option during probability calculation procedure of parallel computation,
+ParasoR computes RNA secondary structure for a limited range by this option during probability calculation procedure of parallel computation.
 Please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR) too.
 * -s \[ start position (1-N) \]
 * -e \[ end position (s-N) \]
@@ -81,10 +81,10 @@ But <b>unfortunately, scaling of energy parameters according to the temperature 
 ***
 
 ## <a name="head5"></a>File prefix
-ParasoR constructs intermediate output files with a file prefix.
-Any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance until cd option is invalid.
+ParasoR constructs intermediate output files with a designated file prefix.
+Until cd option is invalid, any slash (//) is automatically removed from the prefix to avoid a risk of accidental file disappearance.
 
-If you would like to use other locations, please confirm that they have a same directory structure such as an outer and prob directory.
+If you would like to use other locations, please confirm that they have a same directory structure (containing an outer and prob directory).
 
 In addition, ParasoR appends name specifiers when reading multi FASTA format.
 (If the first line is ">align1" with an option "--name test" and "-r", a file prefix will be "testalign1_rev_".)
@@ -102,7 +102,7 @@ In addition, ParasoR appends name specifiers when reading multi FASTA format.
 
 ## <a name="head6"></a>Text mode
 ParasoR constructs intermediate output files in binary format to save file space.
-With this option, they are stored in a readable format (and a precision simultaneously decreases).
+With this option, they are stored in a readable format (but a precision of floating points may decrease).
 * --text
 
 #### Default: (off)
