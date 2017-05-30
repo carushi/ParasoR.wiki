@@ -12,7 +12,7 @@ you can instantly try ParasoR analysis using command lines shown below.
     ParasoR --pre --input hoge.fasta
 ```
 
-**Here is a [tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial) for trial.**
+**Here is also a [tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial).**
 
 About parallel computation for long sequences, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
 
