@@ -1,4 +1,4 @@
-## Run computation
+## Run non-parallel computation
 
 
 ### Tutorial 1
@@ -28,3 +28,18 @@ ParasoR --pre --input <fasta> --stem -s 10 -e 20 # Output stem probability from 
 ```
 
 
+
+## Run non-parallel computation
+
+### Tutorial 3
+
+* Sequence: default p53 sequence
+
+```
+ParasoR -i 0 -k 2
+ParasoR -i 1 -k 2
+ParasoR -i 2 -k 2
+ParasoR --stem -s 20 -e 30 --stdout
+ParasoR --stemdb -i 0 -k 2 --stdout
+
+```
