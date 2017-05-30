@@ -1,9 +1,11 @@
-## Rfold model (not parallel calculation)
+## Rfold model (not-parallel calculation)
 * --pre
  * ParasoR carries out calculation based on normal Rfold model with this option.
  * In this mode, ParasoR computes a partition function and features shown below.
 
-### List:
+-----
+
+## List:
 ### 1. [Bpp](#head1)
 ### 2. [Stem prob](#head2)
 ### 3. [Acc](#head3)
@@ -36,7 +38,7 @@ Output base pairing probability for the possible base pair within the range of t
 Output accessible energies for each window-length subsequence.
 
     ParasoR --pre --acc
-    ParasoR --pre --acc -w 20
+    ParasoR --pre --acc -w 10
 
     #Format: Range (Left-Right) {tab} : {tab} Acc (kcal/mol)
     *       1-11    :       7.115570499
