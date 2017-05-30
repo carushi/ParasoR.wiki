@@ -43,7 +43,7 @@ But our previous study suggests that 200 nt is enough for mRNA structure predict
     ParasoR --constraint 100
 * Warning:
  * All possible structures are covered when W=N-1.
- * A base pair for <b>a hairpin loop of 3-nt long</b> can be considered when <b>W=4</b>. 
+ * A base pair closing <b>a hairpin loop of 3-nt long</b> can be considered when <b>W=4</b>. 
 
 ***
 
@@ -67,7 +67,7 @@ ParasoR can parse energy files which follow RNAfold parameter file format (v1 an
 Or you can choose a type of energy parameter set from T (Turner2004) and A (Andronescu2007).
 
 Setting of the temperature can scale Boltzmann factors of free energies.
-<b>Unfortunately, scaling of energy parameters according to the temperature is not implemented yet.</b>
+But <b>unfortunately, scaling of energy parameters according to the temperature is not implemented yet.</b>
 
 * --energy [file path]
 * -T [temperature]
@@ -76,7 +76,7 @@ Setting of the temperature can scale Boltzmann factors of free energies.
 
 #### Sample:
     ParasoR --energy T
-    ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004.par
+    ParasoR --energy /home/carushi/ParasoR/energy_param/rna_turner2004_new.par
 
 ***
 
