@@ -66,15 +66,20 @@ Run a test script.
 
 Then, ParasoR creates test outputs to the doc folder.
 
-* doc/pre.txt (stem probability)
+* doc/pre.txt
+  * stem probability
 
-* doc/pre_r.txt (stem probability for an anti-sense sequence)
+* doc/pre_r.txt
+  * stem probability for an **anti-sense** sequence
 
-* doc/stem.txt (stem probability for an anti-sense sequence by parallel calculation)
+* doc/stem.txt
+  * stem probability for an anti-sense sequence by **parallel calculation**
 
-* doc/stem_mem.txt (stem probability for an anti-sense sequence by parallel calculation with memory-saving mode)
+* doc/stem_mem.txt
+  * stem probability for an anti-sense sequence by **parallel calculation with memory-saving mode**
 
-* doc/struct.txt (centroid structure with a reliability of base pairing probability)
+* doc/struct.txt
+  * **centroid structure** with a reliability of base pairing probability
 
 In prob folder, you can find sample structure images.
 
