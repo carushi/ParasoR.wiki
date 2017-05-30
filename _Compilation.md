@@ -18,7 +18,7 @@ Type cd (UNIX or Linux) or dir (Windows) command.
 
 For example, if ParasoR folder is at /home/carushi/Downloads/ParasoR/,
 
-    cd /home/carushi/Downloads/ParasoR/src
+    cd /home/carushi/Downloads/ParasoR/
 
 
 ***
