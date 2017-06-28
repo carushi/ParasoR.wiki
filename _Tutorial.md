@@ -29,7 +29,7 @@ ParasoR --pre --input <fasta> --stem -s 10 -e 20 # Output stem probability from 
 
 
 
-## Run non-parallel computation
+## Run parallel computation
 
 ### Tutorial 3
 
