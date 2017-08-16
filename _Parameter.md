@@ -122,4 +122,4 @@ If you set n characters within the sequence, ParasoR computes a pseudo interacti
 #### Default: (off)
 
 #### Sample:
-    ParasoR --hard ...(((nnn)))... -f AAACCCNNNGGGAAA
+    ParasoR --hard **.(((nnn)))..* -f AAACCCNNNGGGAUU
