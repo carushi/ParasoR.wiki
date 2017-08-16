@@ -9,7 +9,7 @@
 
 ***
 
-##<a name="head1"></a>Structure
+## <a name="head1"></a>Structure
 ParasoR calculates two types of structure 1) γ-centroid structure and 2) structures with reliable base pairs.
 Both of them has no incompatible base pairs but they are based on different measures.
 
@@ -36,8 +36,8 @@ Structure
 * Stem probability
 * Base pairing probability
 
-####Default: (bpp)
-####Sample:
+#### Default: (bpp)
+#### Sample:
     ParasoR --bpp ...
     ParasoR --bpp=0.5 ...
     ParasoR --stem ...
@@ -45,8 +45,8 @@ Structure
 ***
 
 ## <a name="head3"></a>Accessibility
-####Default: (window=10)
-####Sample:
+#### Default: (window=10)
+#### Sample:
     ParasoR --acc
     ParasoR --acc -w 20
 
@@ -55,8 +55,8 @@ Structure
 ## <a name="head4"></a>Motif
 RNA profiles represent a loop probability of each loop type (Bulge, Outer=Exterior, Hairpin, Multi, Stem, and Interior).
 A profile motif sequence shows the first letter of the loop name based on the highest RNA profiles at each position.
-####Default:
-####Sample:
+#### Default:
+#### Sample:
     ParasoR --prof
     ParasoR --motif
 
@@ -65,6 +65,6 @@ A profile motif sequence shows the first letter of the loop name based on the hi
 ## <a name="head5"></a>Boundary probability
 A boundary probability corresponds to the probability that there is no base pair with its right side at each position.
 
-####Default: 
-####Sample:
+#### Default: 
+#### Sample:
     ParasoR --pre --boundary
