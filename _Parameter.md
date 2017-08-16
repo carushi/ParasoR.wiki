@@ -5,7 +5,7 @@
 ### 4. [Energy parameter](#head4)
 ### 5. [File prefix](#head5)
 ### 6. [Text mode](#head6)
-### 7. [Hard constraint)(#head7)
+### 7. [Hard constraint](#head7)
 
 ***
 
