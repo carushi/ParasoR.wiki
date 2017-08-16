@@ -9,7 +9,7 @@
 ParasoR --pre -f ACCCU --stem
 ParasoR --pre -f ACCCU --energy A # Andronescu energy parameters
 ParasoR --pre -f ACCCU --acc 0    # Energy of accessibility for each base
-ParasoR --pre -f ACCCU --acc 4    # max window size
+ParasoR --pre -f ACCCU --acc 4    # Set a max window size to 5 bases
 ParasoR --pre -f ACCCU --bpp=0.1  # bpp>=0.1
 ParasoR --pre -f ACCCU --prof
 ParasoR --pre -f ACCCU --motif
