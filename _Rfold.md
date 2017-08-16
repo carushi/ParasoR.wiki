@@ -1,4 +1,4 @@
-## Rfold model (not-parallel calculation)
+## Rfold model (non-parallel calculation)
 * --pre
  * ParasoR carries out calculation based on normal Rfold model with this option.
  * In this mode, ParasoR computes a partition function and features shown below.
