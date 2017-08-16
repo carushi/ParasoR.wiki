@@ -5,6 +5,7 @@
 ### 4. [Energy parameter](#head4)
 ### 5. [File prefix](#head5)
 ### 6. [Text mode](#head6)
+### 7. [Hard constraint)(#head7)
 
 ***
 
@@ -109,3 +110,16 @@ With this option, they are stored in a readable format (but a precision of float
 
 #### Sample:
     ParasoR --text
+
+
+***
+
+## <a name="head7"></a>Hard constraint
+ParasoR accepts a hard constraint for a single sequence during non-parallel computation.
+If you set n characters within the sequence, ParasoR computes a pseudo interaction energy (only structures having hairpin loop exactly on the n characters without hairpin energies).
+* --hard [sequence]
+
+#### Default: (off)
+
+#### Sample:
+    ParasoR --hard ...(((nnn)))... -f AAACCCNNNGGGAAA
