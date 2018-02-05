@@ -30,3 +30,6 @@ please refer [Secondary structure prediction](https://github.com/carushi/ParasoR
 * 17.07.05 -- MFE structure prediction and interaction energy computation were implemented in the latest version (prototype version).
 * 16.06.21 -- Calculation of too short sequences (shorter than the length of maximal span) was reported to be not finished in ParasoR mode v1.0.0 due to the file name inconsistency.**[Fix]**
 * 16.05.06 -- v1.0 Released.
+
+## External link
+* [https://omictools.com/parasor-tool](https://omictools.com/parasor-tool)
