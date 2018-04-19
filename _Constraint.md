@@ -12,7 +12,8 @@
 
 
 * --mfe
-  * compute a minimum free energy structure
+  * compute a minimum free energy
+  * Caution: just computes the MFE energy, not structure. MFE structure computation is under construction.
 
 
 -----
