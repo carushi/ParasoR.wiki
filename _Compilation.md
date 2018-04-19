@@ -2,13 +2,13 @@
 ### Step:
 
 
-### 1. [Move to src directory in the downloaded folder](#head1)
+### 1. [Move to src directory ](#head1)
 ### 2. [Make an executable file](#head2)
 ### 3. [Test](#head3)
 
 ***
 
-## <a name="head1"></a>Move to src directory in the downloaded folder 
+## <a name="head1"></a>Move to src directory 
 
 
 Type cd (UNIX or Linux) or dir (Windows) command.
@@ -20,6 +20,8 @@ For example, if ParasoR folder is at /home/carushi/Downloads/ParasoR/,
 
     cd /home/carushi/Downloads/ParasoR/
 
+Because ParasoR continuously needs several files in that directory even after compilation,
+please move ParasoR folder first to an appropriate location for maintenance.
 
 ***
 
@@ -53,6 +55,8 @@ you can also try a primitive makefile (stored as "_Makefile") as follows.
 Or
 
     autoreconf -ivf
+    ./configure
+    make
 
 
 ***
