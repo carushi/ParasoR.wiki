@@ -16,6 +16,10 @@
 
 6. [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction)
 
+7. [Constraint mode](https://github.com/carushi/ParasoR/wiki/_Constraint)
+
+8. [Interaction mode](https://github.com/carushi/ParasoR/wiki/_Interaction)
+
 8. [Simulation](https://github.com/carushi/ParasoR/wiki/_Simulation)
 
 7. [Directory](https://github.com/carushi/ParasoR/wiki/_Directory)
