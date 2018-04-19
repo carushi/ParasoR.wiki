@@ -17,4 +17,4 @@
 
 -----
 
-    ParasoR --pre --mfe -f AAACCCUUUGGGAAA 
+    ParasoR --pre --mfe -f AAACCCUUUGGGAAA --struct
