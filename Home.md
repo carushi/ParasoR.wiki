@@ -3,23 +3,21 @@
 _Let's start using ParasoR and genome-wide RNA structure prediction on your own PC!_
 ***
 
-For any short sequence,
+For any short RNA sequence,
 
-you can instantly try ParasoR analysis using command lines shown below.
+you can instantly try ParasoR analysis by typing command lines shown below.
 
 ```
     ParasoR --pre -f UCCCG
-    ParasoR --pre --input hoge.fasta
+    ParasoR --pre --input foo.fasta
 ```
 
-**Here is also a [tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial).**
+**Here is a [tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial).**
 
 About parallel computation for long sequences, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
 
 
-For detailed analyses, 
-
-please refer [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction) and [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter).
+For detailed analyses, check [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction) and [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter).
 
 
 ----
