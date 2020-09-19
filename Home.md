@@ -1,6 +1,6 @@
-![logo](https://sites.google.com/site/cawatchm/software/parasor/logo.png)
 
-_Let's start using ParasoR and genome-wide RNA structure prediction on your own PC!_
+
+_Let's start using ParasoR for genome-wide RNA structure prediction on your own PC!_
 ***
 
 For any short RNA sequence,
