@@ -32,7 +32,7 @@ ParasoR -i 0 -k 2 --mout=[output file name] -m I --stem # insertion
 ParasoR -i 0 -k 2 --mout=[output file name] -m D --stem # deletion
 ```
 
-The below is an example output for the test sequence,
+The below is an example output of substitution simulation for the test sequence,
 ```
 # Base type: 0 (deletion), 1 (A), 2 (C), 3 (G), 4 (U)
 # correlation(win): correlation for a part of vector, window size=10
