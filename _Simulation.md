@@ -1,4 +1,4 @@
-# Single point mutation
+# Simulation of conformational changes caused by SNV
 Radiam is a novel algorithm to simulate RNA secondary structure with a single point mutation such as substitution, deletion, and insertion. Radiam applies the framework of ParasoR to efficiently compute base pairing probability of a subsequence of long RNAs.
 
 ## Options used for the simulation mode of single point mutation
