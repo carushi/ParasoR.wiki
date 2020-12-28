@@ -41,7 +41,7 @@ But our previous study suggests that 200 nt is enough for mRNA structure predict
 #### Default: 200
 
 #### Sample:
-    ParasoR --constraint 100
+    ParasoR --constraint=100
 * Warning:
  * All possible structures are covered when W=N-1.
  * A base pair closing <b>a hairpin loop of 3-nt long</b> can be considered when <b>W=4</b>. 
@@ -70,7 +70,7 @@ Or you can choose a type of energy parameter set from T (Turner2004) and A (Andr
 Setting of the temperature can scale Boltzmann factors of free energies.
 But <b>unfortunately, scaling of energy parameters according to the temperature is not implemented yet.</b>
 
-* --energy [file path]
+* --energy=[file path]
 * -T [temperature]
 
 #### Default: (energy=Turner2004, T=37)
