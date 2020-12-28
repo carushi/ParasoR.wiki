@@ -1,6 +1,12 @@
 # Single point mutation
 Radiam is a novel algorithm to simulate RNA secondary structure with a single point mutation such as substitution, deletion, and insertion. Radiam applies the framework of ParasoR to efficiently compute base pairing probability of a subsequence of long RNAs.
 
+## Options used for the simulation mode of single point mutation
+```
+-m [S|I|D] # type of mutation
+--mout(=[output file name]) # write the output to the stdout or specified file
+```
+
 ## Procedure:
 
 ### 1. Preprocessing
@@ -21,9 +27,9 @@ ParasoR -i 2 -k 2 --stemdb # connect the stem probability files
 After the process of database construction, the simulation can be carried out with an "m" option.
 
 ```
-ParasoR -i 0 -k 2 --mout=[file name prefix] -m S --stem # substitution
-ParasoR -i 0 -k 2 --mout=[file name prefix] -m I --stem # insertion
-ParasoR -i 0 -k 2 --mout=[file name prefix] -m D --stem # deletion
+ParasoR -i 0 -k 2 --mout=[output file name] -m S --stem # substitution
+ParasoR -i 0 -k 2 --mout=[output file name] -m I --stem # insertion
+ParasoR -i 0 -k 2 --mout=[output file name] -m D --stem # deletion
 ```
 
 The below is an example output for the test sequence,
@@ -42,5 +48,5 @@ pos	type	max_diff	correlation	correlation(win)
 where max_diff, correlation, and correlation(win) represents the maximum difference of stem probability, Pearson's correlation coefficient for the vector of stem probabilities, and the one only for the window of a specified size around the mutation.
 The start and end of the region where a mutation is induced can be set in a different way as shown below.
 ```
-ParasoR -s 1 -e 100 --mout=[file name prefix] -m S --stem # substitution
+ParasoR -s 1 -e 100 --mout=[output file name] -m S --stem # substitution
 ```
