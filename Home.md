@@ -1,11 +1,11 @@
 
 
-_Let's start using ParasoR for genome-wide RNA structure prediction on your own PC!_
+_Try genome-wide RNA structure prediction on your own PC using ParasoR!_
 ***
 
 For any short RNA sequence,
 
-you can instantly try ParasoR analysis by typing command lines shown below.
+you can instantly perform a ParasoR analysis by command lines shown below.
 
 ```
     ParasoR --pre -f UCCCG
@@ -24,6 +24,7 @@ For detailed analyses, check [Secondary structure prediction](https://github.com
 
 
 ## Change log:
+* 20.12.28 -- Add a tutorial for simulation with a single point mutation.
 * 18.03.05 -- Fix BLstar parameter reading process. Please use the latest source codes to do in a correct way.
 * 17.07.05 -- MFE structure prediction and interaction energy computation were implemented in the latest version (prototype version).
 * 16.06.21 -- Calculation of too short sequences (shorter than the length of maximal span) was reported to be not finished in ParasoR mode v1.0.0 due to the file name inconsistency.**[Fix]**
