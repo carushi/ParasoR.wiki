@@ -4,7 +4,7 @@ Radiam is a novel algorithm to simulate RNA secondary structure with a single po
 ## Options used for the simulation mode of single point mutation
 ```
 -m [S|I|D] # type of mutation
---mout(=[output file name]) # write the output to the stdout or specified file
+--mout or --mout=[output file name] # write the output to the stdout or specified file
 ```
 
 ## Procedure:
