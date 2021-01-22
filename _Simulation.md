@@ -45,7 +45,7 @@ pos	type	max_diff	correlation	correlation(win)
 2	3	0.810627	0.962410	0.888790
 ...
 ```
-where max_diff, correlation, and correlation(win) represents the maximum difference of stem probability, Pearson's correlation coefficient for the vector of stem probabilities, and the one only for the window of a specified size around the mutation.
+where max_diff, correlation, and correlation(win) represents the maximum difference of stem probability, Pearson's correlation coefficient for the vector of stem probabilities for the range of maximal span and specified window size size around the mutation.
 The start and end of the region where a mutation is induced can be set in a different way as shown below.
 ```
 ParasoR -s 1 -e 100 --mout=[output file name] -m S --stem # substitution
