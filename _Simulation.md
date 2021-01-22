@@ -37,12 +37,12 @@ The below is an example output of substitution simulation for the test sequence,
 # Base type: 0 (deletion), 1 (A), 2 (C), 3 (G), 4 (U)
 # correlation(win): correlation for a part of vector, window size=10
 pos	type	max_diff	correlation	correlation(win)
-1	2	0.049896	0.999856	0.998630
-1	3	0.989273	0.971163	0.988951
-1	4	0.063712	0.999636	0.998632
-2	1	0.814961	0.943222	0.763569
-2	2	0.804554	0.899807	0.953104
-2	3	0.810627	0.962410	0.888790
+1	2	0.049896	0.999855	0.998630
+1	3	0.989273	0.970894	0.988951
+1	4	0.063712	0.999634	0.998632
+2	1	0.814961	0.942791	0.763569
+2	2	0.804554	0.899221	0.953104
+2	3	0.810627	0.962093	0.888790
 ...
 ```
 where max_diff, correlation, and correlation(win) represents the maximum difference of stem probability, Pearson's correlation coefficient for the vector of stem probabilities for the range of maximal span and specified window size size around the mutation.
