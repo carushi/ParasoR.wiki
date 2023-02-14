@@ -11,12 +11,9 @@ ParasoR can perform RNA secondary structure prediction and a variety of RNA stru
     ParasoR --pre --input example.fasta
 ```
 
-**Here is a [tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial).**
-
-About parallel computation for long sequences, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
-
-
-For detailed analyses, check [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction) and [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter).
+* **[Tutorial](https://github.com/carushi/ParasoR/wiki/_Tutorial)** is available here.
+* About **parallel computation for long sequences**, please refer [ParasoR model](https://github.com/carushi/ParasoR/wiki/_ParasoR).
+* For more detail, check [Secondary structure prediction](https://github.com/carushi/ParasoR/wiki/_Prediction) and [Basic parameter setting](https://github.com/carushi/ParasoR/wiki/_Parameter).
 
 
 ----
