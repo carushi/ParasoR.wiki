@@ -8,7 +8,7 @@ We tested ParasoR running with
 
 Before compiling the sources, GNU automake and autotool are required.
 
-Because **ParasoR utilizes simple parallel processes rather than specific techniques (e.g. MPI, openMP, and multithreading) for parallel computation, just running multiple jobs with setting different index numbers in the option is enough for its parallelization (although some dependency remains in the order of jobs).
+Because ParasoR utilizes simple parallel processes rather than specific techniques (e.g. MPI, openMP, and multithreading) for parallel computation, just running multiple jobs with the index numbers in the option is enough for its parallelization (although some dependency remains in the order of jobs).
 
 
 ### Visualization
