@@ -35,6 +35,7 @@ For detailed analyses, check [Secondary structure prediction](https://github.com
   * [https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1067-9](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1067-9)
   * [Genome-Wide RNA Secondary Structure Prediction](https://link.springer.com/protocol/10.1007/978-1-0716-2768-6_3)
   * [My doctoral thesis for the full detail of ParasoR algorithm](https://repository.dl.itc.u-tokyo.ac.jp/?action=repository_uri&item_id=51032&file_id=14&file_no=1)
+* Radiam (Mutational structure analysis)
   * [RNA Secondary Structure Alteration Caused by Single Nucleotide Variants](https://link.springer.com/protocol/10.1007/978-1-0716-2768-6_7)
   * [My master's thesis for the full detail of Radiam algorithm](https://www.dropbox.com/s/n3runu8t0cnxrsn/Master_thesis.pdf?dl=0)
 * Others
