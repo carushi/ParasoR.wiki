@@ -2,17 +2,20 @@
 ### ParasoR
 * C++11
 
-We already tested ParasoR running with Apple LLVM version 6.0, GCC 4.5.3, and 4.8.1.
-For standard compilation, GNU automake and autotool are required.
+We tested ParasoR running with 
+* Apple LLVM: 6.0 and 14.0.0
+* GCC: 4.5.3 and 4.8.1
 
-Because **ParasoR does not depend on specific techniques for parallel computation** (e.g. MPI, openMP, and multithreading), its parallel computation can be carried out as different jobs (although some dependency remains in the order of jobs).
+Before compiling the sources, GNU automake and autotool are required.
+
+Because **ParasoR utilizes simple parallel processes rather than specific techniques (e.g. MPI, openMP, and multithreading) for parallel computation, just running multiple jobs with setting different index numbers in the option is enough for its parallelization (although some dependency remains in the order of jobs).
 
 
 ### Visualization
-* Probability: R language 
+* (Optional) R language 
 
-  * Tested by R.3.1.1
+  * R.3.1.1 is tested
 
-* Structure: Postscript visualization
+* Postscript visualization
 
-  * If you require more flexibility, we recommend http://biojs.io/d/drawrnajs using our structure output.
+  * If it is necessary to have more flexibility, http://biojs.io/d/drawrnajs and http://rna.tbi.univie.ac.at/forna/ are recommended.
