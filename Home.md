@@ -1,6 +1,7 @@
+Genome-wide RNA structure prediction on your own PC using ParasoR
 
+*** 
 
-_Try genome-wide RNA structure prediction on your own PC using ParasoR!_
 ***
 
 For any short RNA sequence,
@@ -24,11 +25,17 @@ For detailed analyses, check [Secondary structure prediction](https://github.com
 
 
 ## Change log:
-* 20.12.28 -- Add a tutorial for simulation with a single point mutation.
-* 18.03.05 -- Fix BLstar parameter reading process. Please use the latest source codes to do in a correct way.
-* 17.07.05 -- MFE structure prediction and interaction energy computation were implemented in the latest version (prototype version).
-* 16.06.21 -- Calculation of too short sequences (shorter than the length of maximal span) was reported to be not finished in ParasoR mode v1.0.0 due to the file name inconsistency.**[Fix]**
-* 16.05.06 -- v1.0 Released.
+* 2023.02.14 -- Update external links and wiki 
+* 2020.12.28 -- Add a tutorial for simulation with a single point mutation.
+* 2018.03.05 -- Fix a harmless bug in BLstar parameter reading process. Recommend to use the latest source codes.
+* 2017.07.05 -- Implement MFE structure prediction and interaction energy computation in the latest version (as a prototype version).
+* 2016.06.21 -- Error of Calculation of too short sequences (shorter than the length of maximal span) was reported to be not finished in ParasoR mode v1.0.0 due to the file name inconsistency.**[Fix]**
+* 2016.05.06 -- v1.0 Released.
 
 ## External link
 * [https://omictools.com/parasor-tool](https://omictools.com/parasor-tool)
+* [https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1067-9](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1067-9)
+* [https://link.springer.com/protocol/10.1007/978-1-0716-2768-6_3](Genome-Wide RNA Secondary Structure Prediction)
+* [https://link.springer.com/protocol/10.1007/978-1-0716-2768-6_7](RNA Secondary Structure Alteration Caused by Single Nucleotide Variants)
+* [https://repository.dl.itc.u-tokyo.ac.jp/?action=repository_uri&item_id=51032&file_id=14&file_no=1](My doctoral thesis for the full detail of ParasoR algorithm)
+* [https://www.dropbox.com/s/n3runu8t0cnxrsn/Master_thesis.pdf?dl=0](My master thesis for the full detail of Radiam algorithm)
